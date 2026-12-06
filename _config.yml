@@ -3,11 +3,11 @@ title: "Agasthya's Astrology"
 tagline: "Classical Jyotisha, tested with care"
 description: "Articles and research on Vedic astrology by Rajaraaman, and the home of the Agasthya's Compass app."
 author: "Rajaraaman"
-url: "https://agasthyasastrology.in"
-baseurl: ""
+url: "https://rajaraamanjs-rstudio.github.io"
+baseurl: "/agasthyasastrology"   # set to "" when the custom domain is connected
 
 # Link to the app. Change this one line if the app moves.
-app_url: "https://analyticsdashboard101.shinyapps.io/Agasthya/"
+app_url: "https://rajaraamanjs-agasthyas-compass.share.connect.posit.cloud/"
 app_name: "Agasthya's Compass"
 
 permalink: /articles/:year/:title/

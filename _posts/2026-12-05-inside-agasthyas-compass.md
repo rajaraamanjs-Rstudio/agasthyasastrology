@@ -27,6 +27,6 @@ Marriage matching (Ashtakoota, Kuja dosha and the 7th house), children, longevit
 
 ## Research Lab
 
-Where classical rules are written down and tested against recorded births. I write about that in [Why I test classical rules against real charts]({% post_url 2026-12-06-testing-classical-rules %}).
+Where classical rules are written down and tested against recorded births. I write about that in [Why I test classical rules against real charts]({{ site.baseurl }}{% post_url 2026-12-06-testing-classical-rules %}).
 
 <a class="btn btn-primary" href="{{ site.app_url }}" target="_blank" rel="noopener">Open Agasthya's Compass</a>
