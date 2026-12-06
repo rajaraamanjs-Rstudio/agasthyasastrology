@@ -1,0 +1,6 @@
+<a class="post-card" href="{{ post.url | relative_url }}">
+  <div class="post-meta">{{ post.date | date: "%-d %B %Y" }}{% if post.category %} &middot; {{ post.category | capitalize }}{% endif %}</div>
+  <h3>{{ post.title }}</h3>
+  <p>{{ post.summary | default: post.excerpt | strip_html | truncatewords: 32 }}</p>
+  <span class="read-more">Read &rarr;</span>
+</a>

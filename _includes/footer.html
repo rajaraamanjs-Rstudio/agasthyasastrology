@@ -1,0 +1,16 @@
+<footer class="footer">
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand">{{ site.title }}</div>
+      <p>{{ site.tagline }}</p>
+    </div>
+    <div class="footer-links">
+      <a href="{{ '/articles/' | relative_url }}">Articles</a>
+      <a href="{{ '/research/' | relative_url }}">Research</a>
+      <a href="{{ '/about/' | relative_url }}">About</a>
+      <a href="{{ site.app_url }}" target="_blank" rel="noopener">{{ site.app_name }}</a>
+      <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+    </div>
+  </div>
+  <p class="footer-small">&copy; {{ 'now' | date: '%Y' }} {{ site.author }}. Astrology is offered for reflection and study, not as medical, legal or financial advice.</p>
+</footer>

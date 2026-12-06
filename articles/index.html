@@ -1,0 +1,21 @@
+---
+title: Articles
+eyebrow: Writing
+intro: Notes on Jyotisha, from first principles to research write-ups. Newest first.
+---
+{% assign cats = site.posts | map: "category" | uniq %}
+<div class="filter">
+  <span>Topics:</span>
+  {% for c in cats %}{% if c %}<a href="#{{ c | slugify }}">{{ c | capitalize }}</a>{% endif %}{% endfor %}
+</div>
+<div class="post-grid">
+  {% for post in site.posts %}{% include post-card.html %}{% endfor %}
+</div>
+{% for c in cats %}{% if c %}
+<h2 id="{{ c | slugify }}" class="cat-head">{{ c | capitalize }}</h2>
+<ul class="post-list">
+  {% for post in site.posts %}{% if post.category == c %}
+  <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a> <span>{{ post.date | date: "%-d %b %Y" }}</span></li>
+  {% endif %}{% endfor %}
+</ul>
+{% endif %}{% endfor %}

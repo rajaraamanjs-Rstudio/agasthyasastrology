@@ -1,0 +1,14 @@
+<header class="nav">
+  <a class="brand" href="{{ '/' | relative_url }}">
+    <img src="{{ '/assets/img/compass.svg' | relative_url }}" alt="" class="brand-mark">
+    <span>{{ site.title }}</span>
+  </a>
+  <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Menu">
+  <label for="nav-toggle" class="nav-burger" aria-hidden="true"><span></span></label>
+  <nav class="nav-links">
+    <a href="{{ '/articles/' | relative_url }}" {% if page.url contains '/articles' %}class="active"{% endif %}>Articles</a>
+    <a href="{{ '/research/' | relative_url }}" {% if page.url contains '/research' %}class="active"{% endif %}>Research</a>
+    <a href="{{ '/about/' | relative_url }}" {% if page.url contains '/about' %}class="active"{% endif %}>About</a>
+    <a class="btn btn-primary" href="{{ site.app_url }}" target="_blank" rel="noopener">Open the app</a>
+  </nav>
+</header>
