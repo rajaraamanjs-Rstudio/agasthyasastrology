@@ -52,6 +52,17 @@ The 4th house is the house of land, the home and the native place. In mundane as
 
 From Leo, both Jupiter and Mars aspect the **10th house**, the house of government and authority.
 
+## The central force and the two judges
+
+The day before the lighting, the Supreme Court directed the **CRPF**, a central armed police force, to provide security on the hill ([LiveLaw](https://www.livelaw.in/top-stories/thiruparankundram-row-supreme-court-orders-lamp-lighting-at-deepathoon-tomorrow-issues-contempt-notice-to-tn-authorities-560277)). The lamp was then lit under the supervision of two retired judges, whom the Court had appointed as joint receivers ([Organiser](https://organiser.org/2026/12/06/431015/bharat/they-waited-wept-fought-then-the-deepathoon-was-lit/)).
+
+The Mars and Jupiter pair in the 4th house describes this very closely:
+
+- **Mars** is the planet of soldiers and armed forces. For a Taurus lagna it rules the **12th house**, the house of people who come from outside, and it stands in the **4th**, the house of the land: a force from outside guarding the hill.
+- From Leo, Mars throws its 4th aspect on **Scorpio, the 7th house**, where the **Sun**, the state, sits. The central force's gaze falls on the state's side of the dispute.
+- **Jupiter** is the planet of judges and of dharma. It sits right beside Mars: the two retired judges supervising the lighting while the force held the hill.
+- Both Mars and Jupiter aspect the **10th house** of authority. For that day, authority over the hill came from the Court and the force it sent, not from the state.
+
 ## The Sun in the 7th
 
 The **Sun** is in **Scorpio, in the 7th house**, aspecting the lagna. The Sun is the planet of the state and of government, and the 7th is the house of the other party in a dispute. In this case the state government was the other side, and it faced a contempt notice from the Supreme Court the day before.
@@ -77,7 +88,7 @@ Pushya is often called the most auspicious of the 27 nakshatras. Its deity is Br
 - **Krittika, the star of fire and of Murugan's mothers, was rising**, in Taurus, the sign where the Deepam Moon is exalted.
 - **The lagna touched the exact degree of the 24 November Deepam Moon** at about 5:27 PM.
 - **The lagna lord Venus was strong but in the 6th house**, describing a dispute that was won.
-- **Mars and Jupiter stood together in the 4th**, the house of the land and the temple.
+- **Mars and Jupiter stood together in the 4th**, the house of the land and the temple: the central force and the two judges on the hill.
 - **The Sun, the state, was in the 7th**, the house of the opposing side.
 - **Saturn, the yogakaraka, was in the 11th**, the house of a wish granted after a long wait.
 
