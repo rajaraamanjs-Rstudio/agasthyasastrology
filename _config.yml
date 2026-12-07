@@ -18,7 +18,7 @@ supabase_publishable_key: "sb_publishable_YaQKHB9oNl5UixVgFYUipQ_YY1EWDLD"
 # Consultation booking (book/index.html). Paste the link of your booking page here,
 # Google Calendar: Appointment schedule > Share > Website embed > Inline, copy the src="..." address
 # (https://calendar.google.com/calendar/appointments/schedules/...?gv=true). Leave "" to show only the request form.
-booking_url: ""
+booking_url: "https://calendar.google.com/calendar/appointments/schedules/AcZssZ3Uf7D0stAEjYIO4Au2KCaFDGIwUUMRJQ_92KIxQ9fWI0c1KYb3M48s5F9nNm3rU_vCFkj8sXRu?gv=true"
 
 permalink: /articles/:year/:title/
 markdown: kramdown
