@@ -138,3 +138,14 @@ hr.ornament::after { content: "\2726  \2726  \2726"; color: var(--saffron); lett
   .post-list li { flex-direction: column; gap: 2px; }
   .prose table { display: block; overflow-x: auto; }
 }
+
+/* Article figures */
+.prose .hero-figure { margin: 0 0 28px; text-align: center; }
+.prose .hero-figure img { max-height: 220px; }
+.prose blockquote.verse { font-style: normal; font-size: 18px; line-height: 1.9; }
+.prose blockquote.verse cite { display: block; margin-top: 10px; font-size: 14px; font-style: italic; color: var(--ink-soft); }
+.chart-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; margin: 20px 0 28px; max-width: none !important; }
+.chart-grid figure { margin: 0; background: var(--parchment-light); border: 1px solid var(--border); border-radius: 10px; padding: 12px; }
+.chart-grid img { display: block; width: 100%; border-radius: 6px; background: #fff; }
+.chart-grid figcaption { margin-top: 10px; font-size: 15px; line-height: 1.5; }
+.chart-grid figcaption ul { margin: 6px 0 0; padding-left: 18px; }
