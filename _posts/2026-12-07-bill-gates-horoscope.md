@@ -99,9 +99,9 @@ His **Rahu mahadasa** began in January 2026 and runs until early 2044. This is a
 
 ## A note on the birth time
 
-The time I have used (20:58) gives a **Gemini** lagna at 21°41'. Astro-Databank's 22:00 gives a **Cancer** lagna at 3°49' instead, so the house readings above depend on which time is right. The planets' signs and the dasa periods hardly change between the two times. The Moon only moves from 14°24' to 15°00' Pisces.
+The time I have used (20:58) gives a **Gemini** lagna at 21°41'. Astro-Databank's 22:00 gives a **Cancer** lagna at 3°49' instead, so the house readings above depend on which time is right. The planets' signs hardly change, but the Moon moves from 14°24' to 15°00' Pisces, and that shifts every dasa date about ten months earlier.
 
-So the strong planets are safe either way: Mercury in its own sign, Venus in its own sign, Saturn exalted, and the cancelled debilitation of the Sun. The dasa timings are also safe. The houses they fall in are not, and the Gemini reading fits his life better: the lagna lord forming Bhadra yoga, and the 5th and 9th lords in a trikona.
+The strong planets are the same either way: Mercury in its own sign, Venus in its own sign, Saturn exalted, and the cancelled debilitation of the Sun. What changes is the houses they fall in, and the dasa timings.
 
 ## Summary
 
