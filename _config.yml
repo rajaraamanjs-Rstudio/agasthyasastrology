@@ -10,6 +10,11 @@ baseurl: ""
 app_url: "https://rajaraamanjs-agasthyas-compass.share.connect.posit.cloud/"
 app_name: "Agasthya's Compass"
 
+# Contact form (contact/index.html). Messages go to the Supabase table compass_feedback.
+# The publishable key is meant to be public: it can only add messages, never read them.
+supabase_url: "https://ranaquevxwgsyfwkrjyu.supabase.co"
+supabase_publishable_key: "sb_publishable_YaQKHB9oNl5UixVgFYUipQ_YY1EWDLD"
+
 permalink: /articles/:year/:title/
 markdown: kramdown
 kramdown:

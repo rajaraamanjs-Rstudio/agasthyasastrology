@@ -149,3 +149,21 @@ hr.ornament::after { content: "\2726  \2726  \2726"; color: var(--saffron); lett
 .chart-grid img { display: block; width: 100%; border-radius: 6px; background: #fff; }
 .chart-grid figcaption { margin-top: 10px; font-size: 15px; line-height: 1.5; }
 .chart-grid figcaption ul { margin: 6px 0 0; padding-left: 18px; }
+
+/* Contact form */
+.contact-form { display: grid; gap: 18px; background: var(--parchment-light); border: 1px solid var(--border);
+  border-top: 4px solid var(--saffron); border-radius: 10px; padding: 26px 28px; }
+.contact-form label { display: grid; gap: 6px; font-weight: 600; color: var(--brown); }
+.contact-form input, .contact-form select, .contact-form textarea { font: inherit; color: var(--ink); background: #fff;
+  border: 1px solid var(--border); border-radius: 8px; padding: 10px 12px; width: 100%; }
+.contact-form input:focus, .contact-form select:focus, .contact-form textarea:focus { outline: 2px solid var(--saffron); border-color: var(--saffron); }
+.contact-form textarea { resize: vertical; min-height: 160px; }
+.contact-form .btn { justify-self: start; border: 0; cursor: pointer; font-family: inherit; }
+.contact-form .btn:disabled { opacity: .6; cursor: wait; }
+.cf-row { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.cf-trap { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.cf-status { margin: 0; min-height: 1.4em; font-weight: 600; }
+.cf-status.ok { color: #2f6b2f; }
+.cf-status.err { color: var(--maroon); }
+.cf-note { font-size: 14px; color: var(--ink-soft); }
+@media (max-width: 640px) { .cf-row { grid-template-columns: 1fr; } .contact-form { padding: 20px; } }

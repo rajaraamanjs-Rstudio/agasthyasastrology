@@ -18,5 +18,4 @@ The sage Agasthya is remembered in the Tamil tradition as a teacher of many scie
 
 ### Get in touch
 
-<!-- Add an email address or social links here when you are ready. -->
-Contact details coming soon.
+Questions, feedback or a consultation request: use the [contact form]({{ '/contact/' | relative_url }}) and I will reply by email.
