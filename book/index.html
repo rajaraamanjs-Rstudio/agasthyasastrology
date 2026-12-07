@@ -1,0 +1,56 @@
+---
+title: Book a consultation
+eyebrow: Consultations
+intro: A one-to-one reading of your chart over a video call or phone. Pick a time that suits you, or send a request and I will reply by email with times.
+---
+{% if site.booking_url and site.booking_url != "" %}
+<div class="booking-embed">
+  <iframe src="{{ site.booking_url }}" title="Choose a consultation time" loading="lazy"></iframe>
+</div>
+<p class="cf-note">If the calendar does not load, <a href="{{ site.booking_url }}" target="_blank" rel="noopener">open the booking page in a new tab</a>.</p>
+<h2 id="request">No time that suits you?</h2>
+<p>Send a request with the days and times that work for you and I will reply by email.</p>
+{% endif %}
+
+<form class="contact-form" id="book-form" novalidate
+      data-url="{{ site.supabase_url }}" data-key="{{ site.supabase_publishable_key }}">
+  <div class="cf-row">
+    <label>Your name
+      <input type="text" name="name" maxlength="120" autocomplete="name" required>
+    </label>
+    <label>Email for my reply
+      <input type="email" name="email" maxlength="200" autocomplete="email" required>
+    </label>
+  </div>
+  <div class="cf-row">
+    <label>Preferred days and times
+      <input type="text" name="when" maxlength="300" required placeholder="e.g. weekday evenings, or Sat 14 Dec morning">
+    </label>
+    <label>How we meet
+      <select name="mode">
+        <option value="Video call">Video call</option>
+        <option value="Phone call">Phone call</option>
+        <option value="In person">In person</option>
+      </select>
+    </label>
+  </div>
+  <fieldset class="cf-birth">
+    <legend>Birth details (for the person whose chart we read)</legend>
+    <div class="cf-row cf-row-3">
+      <label>Date of birth <input type="date" name="dob"></label>
+      <label>Time of birth <input type="time" name="tob"></label>
+      <label>Place of birth <input type="text" name="pob" maxlength="200" placeholder="Town, country"></label>
+    </div>
+  </fieldset>
+  <label>What would you like to look at?
+    <textarea name="message" rows="5" maxlength="4000" required
+              placeholder="Career, marriage, health, a match, timing of an event…"></textarea>
+  </label>
+  <label class="cf-trap" aria-hidden="true">Leave this empty
+    <input type="text" name="website" tabindex="-1" autocomplete="off">
+  </label>
+  <button type="submit" class="btn btn-primary btn-lg">Request a consultation</button>
+  <p class="cf-status" role="status" aria-live="polite"></p>
+</form>
+<p class="cf-note">Your details go only to me and are used only for your reading.</p>
+<script src="{{ '/assets/js/book.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>

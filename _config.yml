@@ -15,6 +15,11 @@ app_name: "Agasthya's Compass"
 supabase_url: "https://ranaquevxwgsyfwkrjyu.supabase.co"
 supabase_publishable_key: "sb_publishable_YaQKHB9oNl5UixVgFYUipQ_YY1EWDLD"
 
+# Consultation booking (book/index.html). Paste the link of your booking page here,
+# Google Calendar: Appointment schedule > Share > Website embed > Inline, copy the src="..." address
+# (https://calendar.google.com/calendar/appointments/schedules/...?gv=true). Leave "" to show only the request form.
+booking_url: ""
+
 permalink: /articles/:year/:title/
 markdown: kramdown
 kramdown:
