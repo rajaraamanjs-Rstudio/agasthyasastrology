@@ -1,0 +1,13 @@
+---
+title: Unsubscribe
+eyebrow: Email alerts
+intro: Stop the festival and important-date emails from Agasthya's Compass.
+sitemap: false
+---
+<form class="contact-form" id="unsubscribe-form" novalidate
+      data-url="{{ site.supabase_url }}" data-key="{{ site.supabase_publishable_key }}">
+  <p class="us-text">Press the button to stop all email alerts for the address this link was sent to. You can switch them on again at any time on the <b>Email alerts</b> page of the app.</p>
+  <button type="submit" class="btn btn-primary btn-lg">Unsubscribe</button>
+  <p class="cf-status" role="status" aria-live="polite"></p>
+</form>
+<script src="{{ '/assets/js/unsubscribe.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>

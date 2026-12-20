@@ -4,7 +4,7 @@ eyebrow: Your data
 intro: What Agasthya's Astrology and the Agasthya's Compass app collect, why, and how to have it removed.
 ---
 
-*Last updated: 12 December 2026*
+*Last updated: 20 December 2026*
 
 This policy covers this website (agasthyasastrology.in) and the Agasthya's Compass app
 it links to. Both are run by {{ site.author }}. Questions go through the [Contact page]({{ '/contact/' | relative_url }}).
@@ -23,6 +23,10 @@ and we do not access your mail, contacts, files or calendar.
 **Email codes.** To confirm that an email address is really yours, and to reset a
 password, we email you a one-time code.
 
+**Email alerts.** If you switch on email alerts in the app, we keep your choices (which
+dates, how often, and the city you picked) so we can send them. Every alert email has an
+unsubscribe link, and you can switch alerts off in the app at any time.
+
 **Birth details.** The dates, times and places you type into the app are used to
 calculate charts while you use it. They are not saved to an account. If you upload your
 own list of charts, it is held only for that visit.
@@ -39,8 +43,8 @@ advertising or tracking cookies.
 
 ## Who handles the data for us
 
-- Supabase: stores accounts and contact messages, sends sign-in codes and runs Google / Microsoft sign-in.
-- Resend: delivers the emails with sign-in codes.
+- Supabase: stores accounts, email alert choices and contact messages, sends sign-in codes and runs Google / Microsoft sign-in.
+- Resend: delivers the emails with sign-in codes and the email alerts you switch on.
 - Posit Connect Cloud: hosts the app.
 - GitHub Pages: hosts this website.
 - OpenAI: writes AI readings, only when you ask for one.
