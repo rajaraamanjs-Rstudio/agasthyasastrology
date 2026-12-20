@@ -178,3 +178,4 @@ hr.ornament::after { content: "\2726  \2726  \2726"; color: var(--saffron); lett
 @media (max-width: 640px) { .cf-row-3 { grid-template-columns: 1fr; } .booking-embed iframe { height: 640px; } }
 /* Shown inside the app: hide site chrome */
 body.embedded .nav, body.embedded .footer { display: none; }
+.us-text { margin: 0; }
